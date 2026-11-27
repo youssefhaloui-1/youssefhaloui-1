@@ -37,7 +37,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,react,laravel" alt="Web & Frameworks" />
 </p>
 
-### Database & Version Control
+### Database & Developer Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github" alt="Database & Version Control" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea" alt="Database & Developer Tools" />
 </p>
